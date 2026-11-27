@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#060b16">
+<title>Christmas Wishlist 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#060b16; --bg2:#0a1324; --panel:rgba(255,255,255,.045); --panel2:rgba(255,255,255,.08);
+  --line:rgba(150,195,255,.16); --line2:rgba(150,195,255,.32);
+  --text:#eaf2ff; --muted:#93a7c8; --dim:#6b7f9f;
+  --ice:#6fe7ff; --green:#4dffa6; --red:#ff4d6d; --gold:#ffd166; --violet:#a495ff;
+  --radius:18px; --font:"Sora",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.45;min-height:100vh;overflow-x:hidden}
+a{color:var(--ice)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--ice);outline-offset:2px;border-radius:8px}
+.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(60vw 40vh at 12% -5%,rgba(77,255,166,.16),transparent 70%),
+    radial-gradient(55vw 45vh at 92% 0%,rgba(111,231,255,.16),transparent 70%),
+    radial-gradient(50vw 40vh at 50% 110%,rgba(164,149,255,.13),transparent 70%),
+    linear-gradient(180deg,var(--bg),var(--bg2))}
+.aurora::after{content:"";position:absolute;inset:0;opacity:.5;
+  background-image:linear-gradient(rgba(150,195,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(150,195,255,.05) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0%,#000 10%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 10%,transparent 75%)}
+#snow{position:fixed;inset:0;z-index:1;pointer-events:none;width:100%;height:100%}
+#app{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 16px 96px}
+.mono{font-family:var(--mono)}
+.muted{color:var(--muted)}
+
+/* top bar */
+.topbar{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+.brand-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px;
+  background:linear-gradient(135deg,rgba(111,231,255,.25),rgba(77,255,166,.18));border:1px solid var(--line2);box-shadow:0 0 24px rgba(111,231,255,.25)}
+.brand b{display:block;font-weight:800;letter-spacing:.02em;line-height:1.1}
+.brand small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.top-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+button.pill:hover{border-color:var(--line2);color:var(--text)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 2s infinite}
+.dot.off{background:var(--red);box-shadow:0 0 10px var(--red);animation:none}
+@keyframes pulse{50%{opacity:.35}}
+
+.banner{margin:4px 0 12px;padding:10px 14px;border-radius:12px;border:1px dashed rgba(255,209,102,.5);background:rgba(255,209,102,.07);color:#ffe2a1;font-size:13.5px}
+
+/* ticker */
+.ticker{overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--panel);margin:0 0 18px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ticker-track{display:inline-flex;gap:34px;padding:9px 0;white-space:nowrap;animation:scroll 40s linear infinite;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker b{color:var(--green);font-weight:700}
+.ticker i{font-style:normal;color:var(--text)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:center;margin:8px 0 26px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ice)}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.02;margin:8px 0 12px;font-weight:800;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--ice),var(--green) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:52ch;margin:0}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cd{padding:16px 6px;border-radius:16px;text-align:center;border:1px solid var(--line);background:linear-gradient(180deg,var(--panel2),var(--panel));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.cd b{display:block;font-family:var(--mono);font-size:clamp(26px,5vw,42px);font-weight:700;color:var(--text);text-shadow:0 0 22px rgba(111,231,255,.55);font-variant-numeric:tabular-nums}
+.cd small{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.cd-label{grid-column:1/-1;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:center;margin-top:2px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 26px}
+.stat{padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.stat b{display:block;font-family:var(--mono);font-size:22px;font-variant-numeric:tabular-nums}
+.stat small{color:var(--muted);font-size:12.5px}
+
+h2{font-size:14px;font-family:var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:26px 0 12px;font-weight:600}
+
+/* people */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.person{position:relative;display:block;text-decoration:none;color:var(--text);padding:18px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(160deg,var(--panel2),var(--panel));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow:hidden;transition:transform .18s,border-color .18s,box-shadow .18s}
+.person::before{content:"";position:absolute;inset:-1px;border-radius:inherit;background:radial-gradient(240px 140px at 85% -10%,hsla(var(--h),90%,60%,.28),transparent 70%);pointer-events:none}
+.person:hover{transform:translateY(-3px);border-color:hsla(var(--h),90%,65%,.7);box-shadow:0 14px 40px rgba(0,0,0,.45),0 0 30px hsla(var(--h),90%,60%,.2)}
+.avatar{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-weight:800;font-size:22px;color:#06101f;
+  background:linear-gradient(135deg,hsl(var(--h),90%,68%),hsl(calc(var(--h) + 40),90%,60%));box-shadow:0 0 26px hsla(var(--h),90%,60%,.45)}
+.avatar{position:relative;overflow:hidden;flex:none}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.person h3{margin:12px 0 2px;font-size:22px;font-weight:700}
+.person .you{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--gold);border:1px solid rgba(255,209,102,.45);border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+.person-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chiplet{font-family:var(--mono);font-size:11.5px;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:rgba(0,0,0,.2)}
+.chiplet.deal{color:var(--green);border-color:rgba(77,255,166,.4)}
+.person .go{position:absolute;right:16px;top:18px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* person page */
+.back{display:inline-flex;gap:6px;align-items:center;text-decoration:none;color:var(--muted);font-family:var(--mono);font-size:12.5px;margin:6px 0 10px}
+.back:hover{color:var(--text)}
+.phead{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.phead h1{font-size:clamp(30px,5vw,46px);margin:0}
+.phead .avatar{width:64px;height:64px;font-size:26px}
+.note{padding:10px 14px;border-radius:12px;border:1px solid rgba(164,149,255,.4);background:rgba(164,149,255,.09);color:#d7d0ff;font-size:13.5px;margin:0 0 14px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.chip{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font-size:13px}
+.chip:hover{border-color:var(--line2);color:var(--text)}
+.chip.on{background:rgba(111,231,255,.14);border-color:var(--ice);color:var(--text)}
+.toolbar .spacer{flex:1}
+.sortwrap{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+select.sort{padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:#0c1730;color:var(--text);font-size:13px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;border-radius:var(--radius);border:1px solid var(--line);background:linear-gradient(170deg,var(--panel2),var(--panel));
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow:hidden;transition:transform .18s,border-color .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);border-color:var(--line2);box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.card.is-claimed{opacity:.72}
+.card-media{position:relative;aspect-ratio:4/3;background:#fff;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:contain;display:block}
+.card-media.ph{background:#0b1428}
+.card-media.ph img{object-fit:cover}
+.badges{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.badge{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 8px;border-radius:8px;color:#06101f;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.badge.off{background:var(--red);color:#fff}
+.badge.drop{background:var(--green)}
+.badge.low{background:var(--gold)}
+.badge.claimed{background:var(--violet)}
+.card-body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-meta{display:flex;justify-content:space-between;gap:8px;align-items:center;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.prio.p1{color:var(--gold)} .prio.p2{color:var(--ice)} .prio.p3{color:var(--muted)}
+.card h3{margin:0;font-size:16px;line-height:1.3;font-weight:600;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sale{font-family:var(--mono);font-size:26px;font-weight:700;color:var(--green);text-shadow:0 0 18px rgba(77,255,166,.35);font-variant-numeric:tabular-nums}
+.sale.plain{color:var(--text);text-shadow:none}
+.reg{font-family:var(--mono);font-size:14px;color:var(--dim);text-decoration:line-through}
+.save{font-family:var(--mono);font-size:11.5px;color:var(--green);border:1px solid rgba(77,255,166,.35);padding:2px 7px;border-radius:999px}
+.price-labels{display:flex;gap:14px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-top:-6px}
+.spark-row{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;color:var(--muted);min-height:30px}
+.spark{width:120px;height:30px;flex:none}
+.spark path{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.spark.down path{stroke:var(--green)} .spark.down circle{fill:var(--green)}
+.spark.up path{stroke:var(--red)} .spark.up circle{fill:var(--red)}
+.notes{margin:0;font-size:13px;color:#c6d3ea;background:rgba(0,0,0,.22);border-left:2px solid var(--line2);padding:6px 10px;border-radius:0 8px 8px 0}
+.orderby{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.orderby.warn{color:var(--gold)} .orderby.late{color:var(--red)}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 12px;border-radius:11px;border:1px solid var(--line2);background:rgba(255,255,255,.06);color:var(--text);text-decoration:none;font-size:13px;font-weight:600;min-height:40px}
+.btn:hover{background:rgba(255,255,255,.12)}
+.btn.yt{border-color:rgba(255,77,109,.5);color:#ffc2cd}
+.btn.primary{background:linear-gradient(135deg,var(--ice),var(--green));color:#04121f;border:0;font-weight:700}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:var(--line);color:var(--muted);font-weight:500}
+.btn.danger{border-color:rgba(255,77,109,.5);color:#ffb3c0}
+.btn:disabled{opacity:.5;cursor:default}
+.claim{display:flex;flex-direction:column;gap:8px;padding-top:9px;border-top:1px dashed var(--line)}
+.claim-status{font-size:13px;color:#d7d0ff}
+.claim-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.owner-tools{display:flex;gap:8px;padding-top:9px;border-top:1px dashed var(--line)}
+.owner-tools .btn{flex:1;min-height:34px;padding:6px 10px;font-size:12.5px}
+.added{font-family:var(--mono);font-size:10.5px;color:var(--dim)}
+.empty{padding:40px 20px;text-align:center;border:1px dashed var(--line2);border-radius:var(--radius);color:var(--muted)}
+.empty b{display:block;font-size:40px;margin-bottom:6px}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:5;padding:14px 20px;border-radius:999px;border:0;font-weight:800;color:#04121f;
+  background:linear-gradient(135deg,var(--ice),var(--green));box-shadow:0 10px 34px rgba(77,255,166,.4)}
+
+/* suggestions */
+.sugs{display:grid;gap:10px}
+.sug{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px;border-radius:14px;border:1px solid rgba(164,149,255,.4);background:rgba(164,149,255,.08)}
+.sug img{width:64px;height:64px;border-radius:10px;object-fit:contain;background:#fff}
+.sug h4{margin:0 0 3px;font-size:14.5px}
+.sug p{margin:0;font-size:12.5px;color:var(--muted)}
+.sug-actions{display:flex;gap:8px}
+
+/* gate + modal */
+.gate{min-height:92vh;display:grid;place-items:center;padding:24px 0}
+.gate-card{width:min(560px,100%);padding:28px;border-radius:24px;border:1px solid var(--line2);background:linear-gradient(170deg,rgba(255,255,255,.1),rgba(255,255,255,.04));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.gate-card h1{font-size:34px}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.who button{padding:14px 8px;border-radius:16px;border:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:600}
+.who button:hover{border-color:hsla(var(--h),90%,65%,.8);background:var(--panel2)}
+.who .avatar{width:46px;height:46px;font-size:19px}
+.who button:last-child:nth-child(3n+1){grid-column:1/-1;flex-direction:row;justify-content:center}
+.field{display:flex;flex-direction:column;gap:5px;text-align:left}
+.field label{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.field input,.field textarea,.field select{padding:11px 12px;border-radius:11px;border:1px solid var(--line2);background:#0b152b;color:var(--text);width:100%;font-size:16px}
+.field textarea{min-height:64px;resize:vertical}
+.err{color:#ffb3c0;font-size:13px;min-height:18px;margin:8px 0 0}
+.backdrop{position:fixed;inset:0;z-index:20;background:rgba(2,6,14,.74);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:center;padding:14px;overflow:auto}
+.modal{width:min(620px,100%);max-height:calc(100vh - 28px);overflow:auto;padding:22px;border-radius:22px;border:1px solid var(--line2);background:#0a1426;box-shadow:0 30px 90px rgba(0,0,0,.7)}
+.modal h3{margin:0 0 4px;font-size:22px}
+.modal form{display:grid;gap:13px;margin-top:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.linkrow{display:grid;grid-template-columns:1fr auto;gap:8px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.seg label{position:relative;text-align:center;padding:10px 6px;border-radius:11px;border:1px solid var(--line);font-size:13px;font-family:var(--font);letter-spacing:0;text-transform:none;color:var(--muted);cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.seg label:has(input:checked){border-color:var(--ice);background:rgba(111,231,255,.14);color:var(--text)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:4px}
+#toasts{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));z-index:40;display:flex;flex-direction:column;gap:8px;align-items:center;width:min(92vw,460px);pointer-events:none}
+.toast{padding:11px 16px;border-radius:12px;background:#12213f;border:1px solid var(--line2);font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.5);animation:rise .25s ease}
+.toast.bad{border-color:rgba(255,77,109,.6)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+footer{margin-top:44px;text-align:center;font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:520px){
+  #app{padding:0 16px 96px}
+  .people{grid-template-columns:1fr 1fr;gap:10px}
+  .person{padding:14px}
+  .person h3{font-size:18px}
+  .person .go{display:none}
+  .grid{grid-template-columns:1fr}
+  .row2{grid-template-columns:1fr}
+  .sug{grid-template-columns:52px 1fr}
+  .sug img{width:52px;height:52px}
+  .sug-actions{grid-column:1/-1}
+  .sug-actions .btn{flex:1}
+  .brand small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .ticker-track,.dot{animation:none}
+  .card,.person{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div id="app"></div>
+<div id="modal-root"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script>
+'use strict';
+/* ============================================================================
+   Family Christmas Wishlist
+   One file. With API_URL empty it runs in demo mode on this device only.
+   Paste the Google Apps Script web app URL into API_URL to go live for the family.
+   ============================================================================ */
+const CONFIG = {
+  API_URL: 'https://script.google.com/macros/s/AKfycbwORnrIvMbT4KQ9A9TCl3iR9ioTRkXjqw3wakldJzn6-HakERJWv9AucSJ8LJ0bNsAXcg/exec',
+  YEAR: 2026,
+  PEOPLE: ['Chris', 'Alicia', 'Dwight', 'Teresa', 'Art', 'Beth', 'Nicole, Wes & Kids'],
+  ADMIN: 'Chris',
+  REFRESH_MS: 60000
+};
+const DEMO = !CONFIG.API_URL;
+const STARTER = /*STARTER*/[]/*END-STARTER*/;
+const HUES = [190, 335, 150, 42, 262, 12, 95];
+const PRIORITY = { 1: '★ Must-have', 2: 'Would love', 3: 'Nice to have' };
+
+/* ---------- small helpers ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = u => { try { const x = new URL(String(u || '').trim()); return (x.protocol === 'https:' || x.protocol === 'http:') ? x.href : ''; } catch (e) { return ''; } };
+const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+const money = n => (n == null || n === '' || isNaN(n)) ? '' : usd.format(Number(n));
+const num = v => { if (v == null || v === '') return null; const n = typeof v === 'number' ? v : parseFloat(String(v).replace(/[^0-9.]/g, '')); return isFinite(n) ? Math.round(n * 100) / 100 : null; };
+const slug = p => String(p).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const possessive = p => /s$/i.test(p) ? p + "'" : p + "'s";
+const pad2 = n => String(n).padStart(2, '0');
+const ymd = d => d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+const parseDay = s => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || '')); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; };
+const fmtDay = s => { const d = parseDay(s); return d ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : ''; };
+const daysLeft = s => { const d = parseDay(s); if (!d) return null; const t = new Date(); t.setHours(0, 0, 0, 0); return Math.round((d - t) / 864e5); };
+const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
+const hue = p => HUES[Math.max(0, CONFIG.PEOPLE.indexOf(p)) % HUES.length];
+const curPrice = it => it.sale != null ? it.sale : it.reg;
+const pctOff = it => (it.sale != null && it.reg != null && it.reg > it.sale) ? Math.round((1 - it.sale / it.reg) * 100) : 0;
+const dropped = it => { const h = it.history || []; return h.length >= 2 && h[h.length - 1].p < h[h.length - 2].p; };
+const isLowest = it => (it.history || []).length >= 2 && it.lowest != null && curPrice(it) != null && curPrice(it) <= it.lowest;
+const ytUrl = t => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(t);
+function placeholder(person) {
+  const h = hue(person);
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h},70%,24%)"/><stop offset="1" stop-color="hsl(${(h + 40) % 360},70%,9%)"/></linearGradient></defs><rect width="400" height="300" fill="url(#g)"/><text x="200" y="182" font-size="100" text-anchor="middle">🎁</text></svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
+const ls = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: keep going */ } },
+  del(k) { try { localStorage.removeItem(k); } catch (e) { /* ignore */ } }
+};
+function toast(msg, bad) {
+  const el = document.createElement('div'); el.className = 'toast' + (bad ? ' bad' : ''); el.textContent = msg;
+  $('#toasts').appendChild(el); setTimeout(() => el.remove(), bad ? 5200 : 3200);
+}
+
+/* ---------- state ---------- */
+const state = {
+  viewer: ls.get('wl_viewer', null), pass: ls.get('wl_pass', ''),
+  items: [], suggestions: [], loaded: false, online: true, lastSync: 0, sig: '',
+  route: { person: null }, filter: 'all', sort: 'priority', modal: null, gateError: ''
+};
+if (state.viewer && CONFIG.PEOPLE.indexOf(state.viewer) < 0) state.viewer = null;
+
+/* ---------- data layer ---------- */
+async function api(action, payload) {
+  const body = Object.assign({ action, pass: state.pass, viewer: state.viewer }, payload || {});
+  if (DEMO) return demoApi(body);
+  const res = await fetch(CONFIG.API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body), redirect: 'follow' });
+  if (!res.ok) throw new Error('Server answered ' + res.status);
+  return res.json();
+}
+
+/* Demo backend: same rules as the Google Sheet backend, stored on this device only. */
+function demoSeed() {
+  const now = new Date().toISOString(), t = ymd(new Date());
+  const back = n => { const d = new Date(); d.setDate(d.getDate() - n); return ymd(d); };
+  const hist = arr => arr.map((p, i) => ({ d: back(arr.length - 1 - i), p }));
+  const mk = (person, title, sale, reg, priority, notes, history, extra) => Object.assign({
+    id: 'd' + Math.random().toString(36).slice(2, 10), person, title, url: 'https://www.google.com/search?tbm=shop&q=' + encodeURIComponent(title.replace(/^Sample: /, '')),
+    image: '', sale, reg, store: 'Sample store', priority, notes, orderBy: '', status: 'active', addedBy: person, addedAt: now, updatedAt: now,
+    lowest: Math.min.apply(null, history), lowestAt: t, history: hist(history), claim: null, reason: ''
+  }, extra || {});
+  const real = (id, person, title, url, image, sale, reg, store, priority, notes) => ({ id, person, title, url, image, sale, reg, store, priority, notes, orderBy: '', status: 'active',
+    addedBy: 'Chris', addedAt: now, updatedAt: now, lowest: sale, lowestAt: sale == null ? '' : t, history: sale == null ? [] : [{ d: t, p: sale }], claim: null, reason: '' });
+  return { items: [
+    /* Real items Chris sent, with prices as read from each store page that day (see starter-items.json). */
+    ...STARTER.map((x, i) => real('real' + String(i + 1).padStart(4, '0'), x.person, x.title, x.url, x.image, x.sale, x.reg, x.store, x.priority || 2, x.notes || '')),
+    /* Sample items so the empty lists show how things look. They vanish when the live sheet is connected. */
+    mk('Alicia', 'Sample: Insulated travel tumbler, 30 oz', 27.99, 35, 1, 'Sage green if they have it', [35, 35, 31.5, 27.99], { claim: { by: 'Chris', at: now, purchased: false } }),
+    mk('Alicia', 'Sample: Cozy weighted blanket', 49.99, 79.99, 2, 'Queen size', [79.99, 69.99, 69.99, 49.99], { orderBy: (() => { const d = new Date(); d.setDate(d.getDate() + 4); return ymd(d); })() }),
+    mk('Beth', 'Sample: Ceramic baking dish set', 44, 60, 2, '', [60, 60, 52, 44], { claim: { by: 'Alicia', at: now, purchased: true } }),
+    mk('Nicole, Wes & Kids', 'Sample: Family board game night bundle', 34.99, 49.99, 1, '', [49.99, 44.99, 34.99]),
+    mk('Beth', 'Sample: Bird feeder with camera', 89.99, 129.99, 2, '', [129.99, 89.99], { status: 'suggested', addedBy: 'Hermes', reason: 'Sample suggestion: 31% off today.' })
+  ] };
+}
+['wl_demo_v1', 'wl_demo_v2', 'wl_demo_v3'].forEach(k => ls.del(k));  /* older demo data */
+function demoDb() { let db = ls.get('wl_demo_v4', null); if (!db || !Array.isArray(db.items)) { db = demoSeed(); ls.set('wl_demo_v4', db); } return db; }
+function demoApi(req) {
+  const db = demoDb(), v = req.viewer, save = () => ls.set('wl_demo_v4', db);
+  const find = id => db.items.find(i => i.id === id);
+  const view = it => { const o = JSON.parse(JSON.stringify(it)); if (o.person === v) { delete o.claim; o.claimHidden = true; } return o; };
+  const canEdit = it => it && (it.person === v || it.addedBy === v || v === CONFIG.ADMIN);
+  const clean = (src, it) => {
+    it.title = String(src.title || '').trim().slice(0, 200); it.url = safeUrl(src.url); it.image = safeUrl(src.image);
+    it.sale = num(src.sale); it.reg = num(src.reg); if (it.sale == null && it.reg != null) { it.sale = it.reg; }
+    it.store = String(src.store || hostOf(it.url) || '').trim().slice(0, 60); it.priority = [1, 2, 3].indexOf(+src.priority) >= 0 ? +src.priority : 2;
+    it.notes = String(src.notes || '').trim().slice(0, 300); it.orderBy = /^\d{4}-\d{2}-\d{2}$/.test(src.orderBy || '') ? src.orderBy : '';
+  };
+  const record = it => { const p = curPrice(it); if (p == null) return; const t = ymd(new Date()), h = it.history, last = h[h.length - 1];
+    if (last && last.d === t) last.p = p; else h.push({ d: t, p });
+    if (it.lowest == null || p < it.lowest) { it.lowest = p; it.lowestAt = t; } };
+  switch (req.action) {
+    case 'hello': return { ok: true, people: CONFIG.PEOPLE, admin: CONFIG.ADMIN };
+    case 'list': return { ok: true, items: db.items.filter(i => i.status === 'active').map(view), suggestions: v === CONFIG.ADMIN ? db.items.filter(i => i.status === 'suggested').map(view) : [] };
+    case 'preview': return { ok: true, found: false, demo: true };
+    case 'add': {
+      const src = req.item || {}; if (src.person !== v && v !== CONFIG.ADMIN) return { ok: false, error: 'not-yours' };
+      const it = { id: 'd' + Math.random().toString(36).slice(2, 10), person: src.person, status: 'active', addedBy: v, addedAt: new Date().toISOString(), updatedAt: new Date().toISOString(), lowest: null, lowestAt: '', history: [], claim: null, reason: '' };
+      clean(src, it); if (!it.title) return { ok: false, error: 'title-needed' }; record(it); db.items.push(it); save(); return { ok: true, id: it.id };
+    }
+    case 'update': { const it = find(req.id); if (!canEdit(it)) return { ok: false, error: 'not-yours' }; clean(req.item || {}, it); if (!it.title) return { ok: false, error: 'title-needed' }; it.updatedAt = new Date().toISOString(); record(it); save(); return { ok: true }; }
+    case 'remove': { const it = find(req.id); if (!canEdit(it)) return { ok: false, error: 'not-yours' }; it.status = 'removed'; save(); return { ok: true }; }
+    case 'claim': { const it = find(req.id); if (!it || it.person === v) return { ok: false, error: 'own-list' }; if (it.claim && it.claim.by !== v) return { ok: false, error: 'already-claimed' }; it.claim = { by: v, at: new Date().toISOString(), purchased: false }; save(); return { ok: true }; }
+    case 'unclaim': { const it = find(req.id); if (!it || !it.claim || it.claim.by !== v) return { ok: false, error: 'not-yours' }; it.claim = null; save(); return { ok: true }; }
+    case 'purchased': { const it = find(req.id); if (!it || !it.claim || it.claim.by !== v) return { ok: false, error: 'not-yours' }; it.claim.purchased = !!req.value; save(); return { ok: true }; }
+    case 'approve': case 'dismiss': { const it = find(req.id); if (v !== CONFIG.ADMIN || !it || it.status !== 'suggested') return { ok: false, error: 'not-allowed' }; it.status = req.action === 'approve' ? 'active' : 'removed'; save(); return { ok: true }; }
+  }
+  return { ok: false, error: 'unknown-action' };
+}
+
+const ERRORS = {
+  'bad-passcode': 'That passcode is not right.', 'pick-a-person': 'Pick who you are first.', 'not-yours': 'Only the list owner can change that.',
+  'own-list': 'You can\'t claim gifts on your own list.', 'already-claimed': 'Someone else just claimed that one.', 'title-needed': 'Give the gift a name.',
+  'not-allowed': 'That needs Chris.', 'bad-url': 'That link doesn\'t look right.', 'busy': 'The list is busy. Try again in a moment.', 'duplicate': 'That link is already on this list.', 'not-found': 'That gift is no longer on the list.'
+};
+const explain = e => ERRORS[e] || ('Something went wrong (' + e + ').');
+
+async function refresh(force) {
+  if (!state.viewer || (!DEMO && !state.pass)) return;
+  try {
+    const r = await api('list');
+    if (!r.ok) { if (r.error === 'bad-passcode') { state.pass = ''; ls.del('wl_pass'); state.gateError = explain(r.error); render(); return; } throw new Error(r.error); }
+    state.online = true; state.lastSync = Date.now(); state.loaded = true;
+    const sig = JSON.stringify([r.items, r.suggestions]);
+    if (sig !== state.sig || force) { state.sig = sig; state.items = r.items || []; state.suggestions = r.suggestions || []; if (!state.modal) render(); }
+    else tick();
+  } catch (e) { state.online = false; if (!state.loaded) { state.loaded = true; render(); toast('Couldn\'t reach the wishlist. Check your connection.', true); } else tick(); }
+}
+async function act(action, payload, okMsg) {
+  try {
+    const r = await api(action, payload);
+    if (!r.ok) { toast(explain(r.error), true); if (r.error === 'already-claimed') refresh(true); return null; }
+    if (okMsg) toast(okMsg);
+    await refresh(true); return r;
+  } catch (e) { toast('Couldn\'t reach the wishlist. Nothing was changed.', true); return null; }
+}
+
+/* ---------- views ---------- */
+/* A photo at photos/<name>.jpg (chris.jpg, nicole-wes-kids.jpg, ...) replaces the letter; no photo, no problem. */
+const avatar = p => `<span class="avatar" style="--h:${hue(p)}" aria-hidden="true">${esc(p[0])}<img src="photos/${slug(p)}.jpg" alt="" data-avatar="1"></span>`;
+
+function gateHtml() {
+  if (!DEMO && !state.pass) return `<div class="gate"><div class="gate-card">
+    <div class="eyebrow">North Pole access</div><h1>Family <span>Wishlist</span></h1>
+    <p class="muted">Type the family passcode to open the lists.</p>
+    <form id="pass-form" style="display:grid;gap:12px;margin-top:18px">
+      <div class="field"><label for="pass">Family passcode</label><input id="pass" name="pass" type="password" autocomplete="off" autocapitalize="off" required></div>
+      <button class="btn primary" type="submit">Open the wishlist</button>
+      <p class="err" role="alert">${esc(state.gateError)}</p>
+    </form></div></div>`;
+  return `<div class="gate"><div class="gate-card">
+    <div class="eyebrow">Christmas ${CONFIG.YEAR}</div><h1>Who's <span>shopping?</span></h1>
+    <p class="muted">Pick your name. Your own list hides who is buying what, so surprises stay surprises.</p>
+    <div class="who">${CONFIG.PEOPLE.map(p => `<button type="button" data-act="pick" data-person="${esc(p)}" style="--h:${hue(p)}">${avatar(p)}${esc(p)}</button>`).join('')}</div>
+  </div></div>`;
+}
+
+function topbarHtml() {
+  return `<header class="topbar">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">❄</span><span><b>Wishlist ${CONFIG.YEAR}</b><small>North Pole mission control</small></span></a>
+    <div class="top-right">
+      <span class="pill" title="Live sync status"><span class="dot${state.online ? '' : ' off'}" id="sync-dot"></span><span id="sync-text">${DEMO ? 'demo' : 'syncing'}</span></span>
+      <button class="pill" type="button" data-act="switch" title="Switch person">${esc(state.viewer)} ▾</button>
+    </div></header>`;
+}
+
+function tickerHtml() {
+  const deals = state.items.filter(i => pctOff(i) > 0).sort((a, b) => pctOff(b) - pctOff(a)).slice(0, 10);
+  if (!deals.length) return '';
+  const run = deals.map(i => `<span>🔥 <i>${esc(i.person)}</i> · ${esc(i.title.slice(0, 46))}${i.title.length > 46 ? '…' : ''} · <b>-${pctOff(i)}%</b> · ${money(i.sale)}</span>`).join('');
+  return `<div class="ticker" aria-label="Current deals"><div class="ticker-track">${run}${run}</div></div>`;
+}
+
+function homeHtml() {
+  const items = state.items, deals = items.filter(i => pctOff(i) > 0);
+  const savings = deals.reduce((s, i) => s + (i.reg - i.sale), 0);
+  const others = items.filter(i => i.person !== state.viewer), claimed = others.filter(i => i.claim).length;
+  const tiles = CONFIG.PEOPLE.map(p => {
+    const mine = items.filter(i => i.person === p), best = Math.max(0, ...mine.map(pctOff)), cl = mine.filter(i => i.claim).length;
+    return `<a class="person" href="#/p/${slug(p)}" style="--h:${hue(p)}">
+      <span class="go">open →</span>${avatar(p)}
+      <h3>${esc(p)}${p === state.viewer ? '<span class="you">YOU</span>' : ''}</h3>
+      <div class="person-meta">
+        <span class="chiplet">${mine.length} ${mine.length === 1 ? 'gift' : 'gifts'}</span>
+        ${best ? `<span class="chiplet deal">up to -${best}%</span>` : ''}
+        ${p === state.viewer ? '<span class="chiplet">🤫 claims hidden</span>' : (mine.length ? `<span class="chiplet">${cl}/${mine.length} claimed</span>` : '')}
+      </div></a>`;
+  }).join('');
+  const sugs = (state.viewer === CONFIG.ADMIN && state.suggestions.length) ? `<h2>Agent suggestions waiting for you</h2><div class="sugs">${state.suggestions.map(s => `
+    <div class="sug"><img src="${esc(safeUrl(s.image) || placeholder(s.person))}" alt="" referrerpolicy="no-referrer" data-person="${esc(s.person)}">
+      <div><h4>${esc(s.title)}</h4><p>For <b>${esc(s.person)}</b> · ${money(curPrice(s))}${pctOff(s) ? ' · -' + pctOff(s) + '%' : ''} · from ${esc(s.addedBy)}</p>${s.reason ? `<p>${esc(s.reason)}</p>` : ''}</div>
+      <div class="sug-actions"><button class="btn primary" type="button" data-act="approve" data-id="${esc(s.id)}">Add</button><button class="btn ghost" type="button" data-act="dismiss" data-id="${esc(s.id)}">Dismiss</button></div></div>`).join('')}</div>` : '';
+  return `<section class="hero">
+      <div><div class="eyebrow">Live family gift tracker</div><h1>Christmas <span>Wishlist</span> ${CONFIG.YEAR}</h1>
+        <p>Every list in one place, with live prices and secret claims. Tap a name to see what they're hoping for, and call dibs so nobody buys the same thing twice.</p></div>
+      <div class="countdown" id="countdown" aria-label="Countdown to Christmas">
+        <div class="cd"><b id="cd-d">--</b><small>days</small></div><div class="cd"><b id="cd-h">--</b><small>hours</small></div>
+        <div class="cd"><b id="cd-m">--</b><small>min</small></div><div class="cd"><b id="cd-s">--</b><small>sec</small></div>
+        <div class="cd-label" id="cd-label">until Christmas morning</div></div>
+    </section>
+    <section class="stats" aria-label="Wishlist totals">
+      <div class="stat"><b>${items.length}</b><small>gifts tracked</small></div>
+      <div class="stat"><b>${deals.length}</b><small>on sale right now</small></div>
+      <div class="stat"><b>${money(savings) || '$0.00'}</b><small>total savings available</small></div>
+      <div class="stat"><b>${claimed}/${others.length}</b><small>claimed on other lists</small></div>
+    </section>
+    ${sugs}
+    <h2>The lists</h2><div class="people">${tiles}</div>`;
+}
+
+function sparkHtml(history) {
+  const pts = (history || []).filter(h => h && h.p != null).slice(-30);
+  if (pts.length < 2) return '';
+  const w = 120, h = 30, pad = 3, ps = pts.map(x => x.p), min = Math.min(...ps), max = Math.max(...ps), span = (max - min) || 1;
+  const xy = pts.map((x, i) => [pad + i * (w - 2 * pad) / (pts.length - 1), pad + (1 - (x.p - min) / span) * (h - 2 * pad)]);
+  const d = xy.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' '), last = xy[xy.length - 1];
+  return `<svg class="spark ${ps[ps.length - 1] <= ps[0] ? 'down' : 'up'}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Price history over ${pts.length} checks, low ${money(min)}, high ${money(max)}"><path d="${d}"/><circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="2.6"/></svg>`;
+}
+
+function cardHtml(it) {
+  const v = state.viewer, own = it.person === v, off = pctOff(it), link = safeUrl(it.url), img = safeUrl(it.image);
+  const canEdit = own || it.addedBy === v || v === CONFIG.ADMIN;
+  const cl = it.claim, byOther = cl && cl.by !== v, byMe = cl && cl.by === v;
+  const badges = [off ? `<span class="badge off">-${off}%</span>` : '', dropped(it) ? '<span class="badge drop">PRICE DROP</span>' : '',
+    isLowest(it) ? '<span class="badge low">LOWEST SEEN</span>' : '', (!own && cl) ? `<span class="badge claimed">${cl.purchased ? 'PURCHASED' : 'CLAIMED'}</span>` : ''].join('');
+  const p = curPrice(it);
+  const priceRow = p == null ? '<div class="price-row"><span class="reg" style="text-decoration:none">Price not set yet</span></div>'
+    : off ? `<div class="price-row"><span class="sale">${money(it.sale)}</span><span class="reg">${money(it.reg)}</span><span class="save">save ${money(it.reg - it.sale)}</span></div><div class="price-labels"><span>sale price</span><span>reg. price ${money(it.reg)}</span></div>`
+    : `<div class="price-row"><span class="sale plain">${money(p)}</span></div><div class="price-labels"><span>regular price · no sale right now</span></div>`;
+  const sp = sparkHtml(it.history);
+  const sparkRow = sp ? `<div class="spark-row">${sp}<span>low ${money(it.lowest)}${it.lowestAt ? ' · ' + esc(fmtDay(it.lowestAt)) : ''}</span></div>`
+    : (p != null ? `<div class="spark-row"><span>Price tracking started${(it.history || [])[0] ? ' ' + esc(fmtDay(it.history[0].d)) : ''}</span></div>` : '');
+  const dl = daysLeft(it.orderBy);
+  const orderBy = dl == null ? '' : dl < 0 ? `<div class="orderby late">⚠ Order-by date passed (${esc(fmtDay(it.orderBy))})</div>`
+    : `<div class="orderby${dl <= 5 ? ' warn' : ''}">${dl <= 5 ? '⏰' : '📦'} Order by ${esc(fmtDay(it.orderBy))} · ${dl === 0 ? 'today' : dl + (dl === 1 ? ' day left' : ' days left')}</div>`;
+  let claim = '';
+  if (!own) claim = byMe ? `<div class="claim"><div class="claim-status">🎁 You're getting this${cl.purchased ? ' · purchased ✓' : ''}</div><div class="claim-row">
+        <button class="btn" type="button" data-act="purchased" data-id="${esc(it.id)}" data-value="${cl.purchased ? '0' : '1'}">${cl.purchased ? 'Not bought yet' : 'Mark purchased'}</button>
+        <button class="btn ghost" type="button" data-act="unclaim" data-id="${esc(it.id)}">Release</button></div></div>`
+    : byOther ? `<div class="claim"><div class="claim-status">🎁 ${esc(cl.by)} is getting this${cl.purchased ? ' · purchased ✓' : ''}</div></div>`
+    : `<div class="claim"><button class="btn primary" type="button" data-act="claim" data-id="${esc(it.id)}">🎁 I'm getting this</button></div>`;
+  const tools = canEdit ? `<div class="owner-tools"><button class="btn ghost" type="button" data-act="edit" data-id="${esc(it.id)}">Edit</button><button class="btn ghost danger" type="button" data-act="remove" data-id="${esc(it.id)}">Remove</button></div>` : '';
+  return `<article class="card${byOther ? ' is-claimed' : ''}">
+    <div class="card-media${img ? '' : ' ph'}"><img referrerpolicy="no-referrer" src="${esc(img || placeholder(it.person))}" alt="${esc(it.title)}" data-person="${esc(it.person)}"><div class="badges">${badges}</div></div>
+    <div class="card-body">
+      <div class="card-meta"><span>${esc(it.store || hostOf(link) || 'Any store')}</span><span class="prio p${it.priority}">${PRIORITY[it.priority] || PRIORITY[2]}</span></div>
+      <h3 title="${esc(it.title)}">${esc(it.title)}</h3>
+      ${priceRow}${sparkRow}
+      ${it.notes ? `<p class="notes">${esc(it.notes)}</p>` : ''}${orderBy}
+      <div class="links">
+        ${link ? `<a class="btn" href="${esc(link)}" target="_blank" rel="noopener noreferrer">View item ↗</a>` : '<span class="btn ghost" aria-disabled="true">No link yet</span>'}
+        <a class="btn yt" href="${esc(ytUrl(it.title))}" target="_blank" rel="noopener noreferrer">▶ YouTube</a>
+      </div>
+      ${claim}${tools}
+      ${it.addedBy && it.addedBy !== it.person ? `<div class="added">added by ${esc(it.addedBy)}</div>` : ''}
+    </div></article>`;
+}
+
+function personHtml(person) {
+  const v = state.viewer, own = person === v, all = state.items.filter(i => i.person === person);
+  let list = all.slice();
+  const f = state.filter;
+  if (f === 'u25' || f === 'u50' || f === 'u100') { const cap = +f.slice(1); list = list.filter(i => curPrice(i) != null && curPrice(i) <= cap); }
+  if (f === 'deals') list = list.filter(i => pctOff(i) > 0);
+  if (f === 'open') list = list.filter(i => !i.claim);
+  const by = { priority: (a, b) => a.priority - b.priority || pctOff(b) - pctOff(a), low: (a, b) => (curPrice(a) ?? 1e9) - (curPrice(b) ?? 1e9),
+    high: (a, b) => (curPrice(b) ?? -1) - (curPrice(a) ?? -1), deal: (a, b) => pctOff(b) - pctOff(a), newest: (a, b) => String(b.addedAt).localeCompare(String(a.addedAt)) };
+  list.sort(by[state.sort] || by.priority);
+  const total = all.reduce((s, i) => s + (curPrice(i) || 0), 0);
+  const chip = (k, label) => `<button class="chip${f === k ? ' on' : ''}" type="button" data-act="filter" data-filter="${k}" aria-pressed="${f === k}">${label}</button>`;
+  const canAdd = own || v === CONFIG.ADMIN;
+  return `<a class="back" href="#/">← all lists</a>
+    <div class="phead" style="--h:${hue(person)}">${avatar(person)}<div><div class="eyebrow">${own ? 'Your wishlist' : 'Wishlist'}</div><h1>${own ? esc(person) : esc(possessive(person)) + ' list'}</h1></div></div>
+    ${own ? '<p class="note">🤫 This is your list, so claims are hidden from you here. Add what you want and let the family do the rest.</p>' : ''}
+    <section class="stats" aria-label="List totals">
+      <div class="stat"><b>${all.length}</b><small>${all.length === 1 ? 'gift' : 'gifts'} on the list</small></div>
+      <div class="stat"><b>${all.filter(i => pctOff(i) > 0).length}</b><small>on sale right now</small></div>
+      <div class="stat"><b>${money(total) || '$0.00'}</b><small>list total at today's prices</small></div>
+      <div class="stat"><b>${own ? '🤫' : all.filter(i => i.claim).length + '/' + all.length}</b><small>${own ? 'claims are secret' : 'claimed so far'}</small></div>
+    </section>
+    <div class="toolbar">${chip('all', 'All')}${chip('u25', 'Under $25')}${chip('u50', 'Under $50')}${chip('u100', 'Under $100')}${chip('deals', 'On sale')}${own ? '' : chip('open', 'Unclaimed')}
+      <span class="spacer"></span>
+      <span class="sortwrap"><label class="muted" for="sort" style="font-size:12.5px">Sort</label>
+      <select class="sort" id="sort" data-act="sort">${[['priority', 'Most wanted'], ['deal', 'Biggest discount'], ['low', 'Price: low to high'], ['high', 'Price: high to low'], ['newest', 'Newest']].map(o => `<option value="${o[0]}"${state.sort === o[0] ? ' selected' : ''}>${o[1]}</option>`).join('')}</select></span>
+    </div>
+    ${list.length ? `<div class="grid">${list.map(cardHtml).join('')}</div>` : `<div class="empty"><b>🎄</b>${all.length ? 'Nothing matches that filter.' : (own ? 'Your list is empty. Add your first gift idea.' : esc(person) + ' hasn\'t added anything yet.')}</div>`}
+    ${canAdd ? `<button class="fab" type="button" data-act="add" data-person="${esc(person)}">＋ Add a gift</button>` : ''}`;
+}
+
+function modalHtml() {
+  const m = state.modal; if (!m) return '';
+  const it = m.item || {}, isEdit = !!m.editing;
+  const val = k => esc(it[k] == null ? '' : it[k]);
+  return `<div class="backdrop" data-act="close-backdrop"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <h3 id="modal-title">${isEdit ? 'Edit gift' : 'Add a gift for ' + esc(m.person)}</h3>
+    <p class="muted" style="margin:0;font-size:13.5px">Paste the product link and tap Auto-fill. Fix anything it misses.</p>
+    <form id="item-form" novalidate>
+      <div class="field"><label for="f-url">Product link</label><div class="linkrow"><input id="f-url" name="url" type="url" inputmode="url" placeholder="https://…" value="${val('url')}"><button class="btn" type="button" data-act="autofill">Auto-fill</button></div></div>
+      <div class="field"><label for="f-title">Gift name</label><input id="f-title" name="title" maxlength="200" required value="${val('title')}"></div>
+      <div class="row2">
+        <div class="field"><label for="f-sale">Sale price</label><input id="f-sale" name="sale" inputmode="decimal" placeholder="55.99" value="${val('sale')}"></div>
+        <div class="field"><label for="f-reg">Regular price</label><input id="f-reg" name="reg" inputmode="decimal" placeholder="89.99" value="${val('reg')}"></div>
+      </div>
+      <div class="field"><label for="f-image">Picture link</label><input id="f-image" name="image" type="url" inputmode="url" placeholder="Filled in by Auto-fill" value="${val('image')}"></div>
+      <div class="row2">
+        <div class="field"><label for="f-store">Store</label><input id="f-store" name="store" maxlength="60" placeholder="Amazon" value="${val('store')}"></div>
+        <div class="field"><label for="f-order">Order by (optional)</label><input id="f-order" name="orderBy" type="date" value="${val('orderBy')}"></div>
+      </div>
+      <div class="field"><label>How much do you want it?</label><div class="seg">${[1, 2, 3].map(n => `<label><input type="radio" name="priority" value="${n}"${(+it.priority || 2) === n ? ' checked' : ''}>${PRIORITY[n]}</label>`).join('')}</div></div>
+      <div class="field"><label for="f-notes">Notes (size, color, model)</label><textarea id="f-notes" name="notes" maxlength="300">${val('notes')}</textarea></div>
+      <p class="err" id="form-err" role="alert"></p>
+      <div class="modal-actions"><button class="btn ghost" type="button" data-act="close">Cancel</button><button class="btn primary" type="submit">${isEdit ? 'Save changes' : 'Add to list'}</button></div>
+    </form></div></div>`;
+}
+
+function render() {
+  const app = $('#app');
+  if ((!DEMO && !state.pass) || !state.viewer) { app.innerHTML = gateHtml(); $('#modal-root').innerHTML = ''; const p = $('#pass'); if (p) p.focus(); return; }
+  const y = window.scrollY;
+  app.innerHTML = topbarHtml()
+    + (DEMO ? '<div class="banner">Demo mode: sample data saved on this device only. Family sync, auto-fill and the price bots switch on once the Google Sheet is connected.</div>' : '')
+    + tickerHtml() + `<main>${state.route.person ? personHtml(state.route.person) : homeHtml()}</main>`
+    + `<footer>Prices are checked by the deal bot and can change at the store. Made with ❄ for the family.</footer>`;
+  $('#modal-root').innerHTML = modalHtml();
+  window.scrollTo(0, y); tick();
+}
+
+function tick() {
+  const st = $('#sync-text'), dot = $('#sync-dot');
+  if (st) { const s = Math.round((Date.now() - state.lastSync) / 1000);
+    st.textContent = !state.online ? 'offline' : !state.lastSync ? 'syncing' : (DEMO ? 'demo · ' : 'live · ') + (s < 5 ? 'just now' : s < 90 ? s + 's ago' : Math.round(s / 60) + 'm ago');
+    if (dot) dot.classList.toggle('off', !state.online); }
+  const d = $('#cd-d'); if (!d) return;
+  let ms = new Date(CONFIG.YEAR, 11, 25) - new Date();
+  if (ms <= 0) { ms = 0; $('#cd-label').textContent = 'Merry Christmas! 🎄'; }
+  const sec = Math.floor(ms / 1000);
+  d.textContent = Math.floor(sec / 86400); $('#cd-h').textContent = pad2(Math.floor(sec % 86400 / 3600));
+  $('#cd-m').textContent = pad2(Math.floor(sec % 3600 / 60)); $('#cd-s').textContent = pad2(sec % 60);
+}
+
+/* ---------- routing + events ---------- */
+function readAddLink() {
+  const h = location.hash || ''; if (h.indexOf('#/add?') !== 0) return null;
+  const q = new URLSearchParams(h.slice(6)), who = slug(q.get('p') || '');
+  const person = CONFIG.PEOPLE.find(p => slug(p) === who) || CONFIG.PEOPLE.find(p => who && slug(p).indexOf(who) === 0) || null;
+  return { person, item: { url: safeUrl(q.get('u')), title: (q.get('t') || '').slice(0, 200), sale: num(q.get('s')), reg: num(q.get('r')), image: safeUrl(q.get('i')), store: (q.get('st') || '').slice(0, 60), notes: (q.get('n') || '').slice(0, 300), priority: +q.get('pr') || 2 } };
+}
+let pendingAdd = readAddLink();
+function openPendingAdd() {
+  const a = pendingAdd; if (!a || !state.viewer || (!DEMO && !state.pass)) return;
+  pendingAdd = null;
+  const person = a.person || state.viewer;
+  history.replaceState(null, '', '#/p/' + slug(person)); readRoute(); render();
+  if (person !== state.viewer && state.viewer !== CONFIG.ADMIN) { toast('Only ' + person + ' or Chris can add to that list.', true); return; }
+  openModal({ person, item: a.item, editing: false });
+  if (a.item.url && !a.item.title) { const b = document.querySelector('[data-act="autofill"]'); if (b) b.click(); }
+}
+function readRoute() {
+  const m = /^#\/p\/([a-z0-9-]+)/i.exec(location.hash || '');
+  const person = m ? CONFIG.PEOPLE.find(p => slug(p) === m[1].toLowerCase()) : null;
+  if ((person || null) !== state.route.person) { state.filter = 'all'; }
+  state.route = { person: person || null };
+}
+window.addEventListener('hashchange', () => { const a = readAddLink(); if (a) { pendingAdd = a; openPendingAdd(); return; } readRoute(); state.modal = null; render(); window.scrollTo(0, 0); });
+
+function openModal(m) { state.modal = m; $('#modal-root').innerHTML = modalHtml(); const t = $('#f-url'); if (t) t.focus(); }
+function closeModal() { state.modal = null; $('#modal-root').innerHTML = ''; }
+
+document.addEventListener('click', async e => {
+  const el = e.target.closest('[data-act]'); if (!el) return;
+  const a = el.dataset.act, id = el.dataset.id;
+  if (a === 'close-backdrop') { if (e.target === el) closeModal(); return; }
+  if (a === 'sort') return;
+  if (a === 'pick') { state.viewer = el.dataset.person; ls.set('wl_viewer', state.viewer); state.sig = ''; render(); await refresh(true); openPendingAdd(); return; }
+  if (a === 'switch') { state.viewer = null; ls.del('wl_viewer'); state.items = []; state.suggestions = []; state.sig = ''; render(); return; }
+  if (a === 'filter') { state.filter = el.dataset.filter; render(); return; }
+  if (a === 'add') { openModal({ person: el.dataset.person, item: null, editing: false }); return; }
+  if (a === 'edit') { const it = state.items.find(i => i.id === id); if (it) openModal({ person: it.person, item: it, editing: true }); return; }
+  if (a === 'close') { closeModal(); return; }
+  if (a === 'remove') { const it = state.items.find(i => i.id === id); if (it && confirm('Remove "' + it.title + '" from the list?')) { el.disabled = true; await act('remove', { id }, 'Removed from the list.'); } return; }
+  if (a === 'claim') { el.disabled = true; await act('claim', { id }, 'It\'s yours. The family can see you\'re getting it.'); return; }
+  if (a === 'unclaim') { el.disabled = true; await act('unclaim', { id }, 'Released. Someone else can claim it now.'); return; }
+  if (a === 'purchased') { el.disabled = true; await act('purchased', { id, value: el.dataset.value === '1' }, el.dataset.value === '1' ? 'Marked as purchased.' : 'Marked as not bought yet.'); return; }
+  if (a === 'approve') { el.disabled = true; await act('approve', { id }, 'Added to the list.'); return; }
+  if (a === 'dismiss') { el.disabled = true; await act('dismiss', { id }, 'Suggestion dismissed.'); return; }
+  if (a === 'autofill') {
+    const url = safeUrl($('#f-url').value), err = $('#form-err');
+    if (!url) { err.textContent = 'Paste the full product link first (it starts with https://).'; return; }
+    err.textContent = ''; el.disabled = true; el.textContent = 'Reading…';
+    try {
+      const r = await api('preview', { url });
+      const set = (sel, v) => { const f = $(sel); if (f && !f.value && v != null && v !== '') f.value = v; };
+      if (r.ok && r.found) { set('#f-title', r.title); set('#f-image', r.image); set('#f-sale', r.sale); set('#f-reg', r.reg); set('#f-store', r.store); toast(r.sale != null ? 'Filled in from the store page. Check the prices.' : 'Got the name and picture. Type the price in.'); }
+      else { set('#f-store', (r && r.store) || hostOf(url)); toast(r && r.demo ? 'Auto-fill switches on with the live sheet. Type the details for now.' : 'That store blocked the read. Type the name and price; the deal bot will fill in the rest tonight.'); }
+    } catch (x) { toast('Couldn\'t read that page. Type the details in.', true); }
+    el.disabled = false; el.textContent = 'Auto-fill';
+  }
+});
+document.addEventListener('change', e => { if (e.target.id === 'sort') { state.sort = e.target.value; render(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && state.modal) closeModal(); });
+document.addEventListener('submit', async e => {
+  e.preventDefault();
+  const form = e.target, fd = new FormData(form), btn = form.querySelector('[type=submit]');
+  if (form.id === 'pass-form') {
+    const pass = String(fd.get('pass') || '').trim(); if (!pass) return;
+    btn.disabled = true; state.pass = pass;
+    try {
+      const r = await api('hello');
+      if (r.ok) { ls.set('wl_pass', pass); state.gateError = ''; render(); await refresh(true); openPendingAdd(); return; }
+      state.pass = ''; state.gateError = explain(r.error);
+    } catch (x) { state.pass = ''; state.gateError = 'Couldn\'t reach the wishlist. Check your connection and try again.'; }
+    render(); return;
+  }
+  if (form.id === 'item-form') {
+    const m = state.modal, err = $('#form-err');
+    const item = { person: m.person, title: String(fd.get('title') || '').trim(), url: String(fd.get('url') || '').trim(), image: String(fd.get('image') || '').trim(),
+      sale: num(fd.get('sale')), reg: num(fd.get('reg')), store: String(fd.get('store') || '').trim(), priority: +fd.get('priority') || 2,
+      notes: String(fd.get('notes') || '').trim(), orderBy: String(fd.get('orderBy') || '') };
+    if (!item.title) { err.textContent = 'Give the gift a name.'; $('#f-title').focus(); return; }
+    if (item.url && !safeUrl(item.url)) { err.textContent = 'The product link should start with https://'; $('#f-url').focus(); return; }
+    if (item.image && !safeUrl(item.image)) { err.textContent = 'The picture link should start with https://'; $('#f-image').focus(); return; }
+    if (item.sale != null && item.reg != null && item.sale > item.reg) { err.textContent = 'The sale price is higher than the regular price. Swap them?'; $('#f-sale').focus(); return; }
+    btn.disabled = true; err.textContent = '';
+    const editing = m.editing ? m.item : null;
+    state.modal = null;
+    const r = editing ? await act('update', { id: editing.id, item }, 'Saved.') : await act('add', { item }, 'Added to the list.');
+    if (!r) state.modal = { person: m.person, item: Object.assign({}, m.item || {}, item), editing: m.editing };  /* keep what was typed */
+    $('#modal-root').innerHTML = modalHtml();
+  }
+});
+/* broken product pictures fall back to a gift tile */
+document.addEventListener('error', e => { const t = e.target; if (t && t.tagName === 'IMG' && t.dataset.avatar) { t.remove(); return; } if (t && t.tagName === 'IMG' && !t.dataset.fb) { t.dataset.fb = '1'; t.src = placeholder(t.dataset.person || ''); if (t.parentElement.classList.contains('card-media')) t.parentElement.classList.add('ph'); } }, true);
+
+/* ---------- snowfall ---------- */
+(function snow() {
+  const c = $('#snow'), ctx = c.getContext('2d');
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { c.remove(); return; }
+  let w, h, flakes = [], raf = 0;
+  const size = () => { const r = Math.min(window.devicePixelRatio || 1, 2); w = c.width = innerWidth * r; h = c.height = innerHeight * r;
+    const n = Math.min(110, Math.round(innerWidth / 11)); flakes = Array.from({ length: n }, () => ({ x: Math.random() * w, y: Math.random() * h, r: (Math.random() * 1.9 + .6) * r, v: (Math.random() * .5 + .25) * r, d: Math.random() * 6.28, o: Math.random() * .5 + .25 })); };
+  const draw = () => { ctx.clearRect(0, 0, w, h);
+    for (const f of flakes) { f.y += f.v; f.d += .008; f.x += Math.sin(f.d) * .35; if (f.y > h + 4) { f.y = -4; f.x = Math.random() * w; }
+      ctx.globalAlpha = f.o; ctx.fillStyle = '#dff6ff'; ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.283); ctx.fill(); }
+    raf = requestAnimationFrame(draw); };
+  size(); draw(); addEventListener('resize', size);
+  document.addEventListener('visibilitychange', () => { cancelAnimationFrame(raf); if (!document.hidden) draw(); });
+})();
+
+/* ---------- start ---------- */
+readRoute(); render(); refresh(true).then(openPendingAdd);
+setInterval(tick, 1000);
+setInterval(() => { if (!document.hidden && !state.modal) refresh(); }, CONFIG.REFRESH_MS);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && !state.modal) refresh(); });
+</script>
+</body>
+</html>
